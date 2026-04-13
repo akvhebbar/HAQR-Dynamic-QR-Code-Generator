@@ -1,0 +1,1 @@
+# HAQR-Dynamic-QR-Code-Generator
